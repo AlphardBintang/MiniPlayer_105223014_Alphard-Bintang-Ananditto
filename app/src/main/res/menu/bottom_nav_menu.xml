@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_player" android:title="Putar Lagu" android:icon="@android:drawable/ic_media_play"/>
+    <item android:id="@+id/nav_sound" android:title="Efek Suara" android:icon="@android:drawable/ic_btn_speak_now"/>
+    <item android:id="@+id/nav_recorder" android:title="Rekam Suara" android:icon="@android:drawable/ic_dialog_dialer"/>
+</menu>
